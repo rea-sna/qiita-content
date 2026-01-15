@@ -1,12 +1,12 @@
 ---
 title: dousoukai-system-01
 tags:
-  - ''
-private: false
+  - 'システム開発'
+private: true
 updated_at: ''
 id: null
 organization_url_name: null
 slide: false
-ignorePublish: false
+ignorePublish: true
 ---
 # new article body
